@@ -191,6 +191,27 @@ start_angle: -150<br/>
 stop_angle: 150<br/>
 num_Major_Ticks: 11<br/>
 distance: 0.5mm<br/>
+gap_at_start_stop: False<br/>
+polygon_verticies: 30<br/>
+line_width: 0.0mm<br/></div></td> </tr>
+</table>
+
+### Arc splitted filled - for Rotary Encoder
+
+<table>
+  <tr>
+    <td>Example</td> <td> Settings: <b>Arc_Splitted_Fill</b> </td></tr>
+  <tr><td rowspan="2" width=65%><img src="docs/Tick_Maks_V2_Example_start_stop_parallel_gap.png" \></td> <td><div style="white-space:pre;">active: True<br/>
+filled: True<br/>
+start_inner_radius: 6.5mm<br/>
+stop_inner_radius: 6.5mm<br/>
+start_outer_radius: 8.0mm<br/>
+stop_outer_radius: 8.0mm<br/>
+start_angle: -180<br/>
+stop_angle: 180<br/>
+num_Major_Ticks: 21<br/>
+distance: 0.5mm<br/>
+gap_at_start_stop: True<br/>
 polygon_verticies: 30<br/>
 line_width: 0.0mm<br/></div></td> </tr>
 </table>
@@ -210,6 +231,7 @@ start_angle: -150<br/>
 stop_angle: 150<br/>
 num_Major_Ticks: 11<br/>
 distance: 0mm<br/>
+gap_at_start_stop: False<br/>
 polygon_verticies: 30<br/>
 line_width: 0.2mm<br/></div></td> </tr>
 </table>

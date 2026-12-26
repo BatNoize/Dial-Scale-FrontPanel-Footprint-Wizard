@@ -6,6 +6,10 @@
 
 [**How to install and start the Plugin**](INSTALL.md)
 
+## Updating from 0.2.0 to 0.3.0
+
+**Restart KiCad after the update.** The internal module structure (imports) changed in 0.3.0. KiCad keeps the old modules in memory until it is closed, so the wizard may fail or keep running the old version. Close all KiCad windows and start KiCad again.
+
 ## Overview
 
 ![Example usage](docs/Example_2.png)
@@ -58,6 +62,7 @@ Here is an overview of the parameters that can be defined in the dialog:
 - ``Stop Angle``: Specify the stopping angle for the arc.
 - ``Num Major Ticks``: Set the number of major tick marks.
 - ``Distance``: Set the cap of major tick marks in mm.
+- ``Gap At Start Stop``: Checkbox. If enabled, half of the ``Distance`` gap is also added at the start and stop angle, so a closed 360° circle keeps a gap of the full ``Distance`` at the joint.
 - ``Polygon Vertices``: Set the number of vertices for the polygon.
 - ``Line Width``: Set the line width for the arc fill.
 ### Center Handle:
